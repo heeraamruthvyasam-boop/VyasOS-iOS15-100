@@ -1,0 +1,15 @@
+BUILD VYASOS APK USING GITHUB ACTIONS
+
+This source ZIP does not include a prebuilt APK. The included GitHub Actions workflow builds it for you.
+
+1. Extract this ZIP.
+2. Upload the contents (including the hidden .github folder) to the root of your GitHub repository.
+   If using the GitHub website, make sure the .github/workflows/build-apk.yml file is included.
+3. Commit/push the files to the main or master branch. The workflow starts automatically.
+   Alternatively, open the repository's Actions tab, select "Build VyasOS APK", and click "Run workflow".
+4. Wait for the workflow to finish successfully.
+5. Open the completed workflow run and scroll to Artifacts.
+6. Download "VyasOS-debug-APK". Extract the downloaded artifact ZIP to get app-debug.apk.
+7. Transfer app-debug.apk to the Android phone and tap it to install.
+
+Note: This produces a debug APK for testing. For public distribution, create a signed release APK and protect your signing key. Review/test the app on your device before distributing it.
